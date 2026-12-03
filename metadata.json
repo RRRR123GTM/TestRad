@@ -1,0 +1,6 @@
+{
+  "name": "Providentia V5 Radiance Cascades",
+  "description": "WebGPU port of Providentia Radiance Cascades 3D: surface-probe radiance cascades with multi-bounce GI and in-frame cascade merging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
